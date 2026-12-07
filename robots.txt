@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /free-forms/upload/
+Disallow: /free-forms/fill/
 
 Sitemap: https://sunnysignings.us/sitemap.xml
 Sitemap: https://sunnysignings.us/free-forms/sitemap-free-forms.xml
